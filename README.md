@@ -65,10 +65,10 @@ I shoot and edit photos as [@kislay.raw](https://www.instagram.com/kislay.raw). 
 
 | Role | |
 |---|---|
-| **Associate Product Manager, UnifyApps** | Own release quality and the product's story; build agents and automations |
-| **Product Analyst, UnifyApps** | Data audits and AI evaluation analysis |
-| **Software Engineering Intern, Walmart** | Shipped production code at scale |
-| **Software Engineering Intern, Sprinklr** | Shipped production code on an enterprise SaaS platform |
+| **Associate Product Manager, UnifyApps** | Own the Credit Dashboard end to end; scoped a headless product and Claude plugin; led AI quality work for government clients |
+| **Product Analyst, UnifyApps** | Delivered AI agents and automations for a global fintech across procurement, payables, finance and talent; ran Text-to-Workflow evals |
+| **Software Engineering Intern, Walmart** | Built a financial forecasting platform and optimized Airflow training and deployment pipelines |
+| **Software Engineering Intern, Sprinklr** | Built a GitLab code-review extension in React using the GitLab API |
 
 ## 🎓 Education
 
@@ -81,6 +81,10 @@ I shoot and edit photos as [@kislay.raw](https://www.instagram.com/kislay.raw). 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+
+**AI product work:** LLM agents · RAG · LLM evals · prompt engineering
 
 <sub>Also comfortable reading Rust, Swift and TypeScript in code review.</sub>
 
